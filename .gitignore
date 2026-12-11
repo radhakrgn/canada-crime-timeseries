@@ -1,0 +1,17 @@
+# Byte-compiled and cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+jupyter_notebook_config.py
+
+# OS
+.DS_Store
+Thumbs.db
