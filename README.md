@@ -65,8 +65,6 @@ The one category the models could not fit was provincial and territorial acts re
 ├── figures/                                   Charts used in this document
 ├── report/
 │   └── covid-crime-time-series-paper.pdf      Full write-up with all result tables
-├── slides/
-│   └── covid-crime-presentation.pptx          Presentation deck
 └── requirements.txt
 ```
 
